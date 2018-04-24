@@ -5,11 +5,16 @@
 O objetivo deste projeto é trazer a sua empresa um controle maior sobre seus ativos, em nosso sistema implementamos algumas funcionalidades que irão lhe permitir responder algumas perguntas básicas sobre cada ativo imobilizado na empresa, perguntas como:
 
 **1. Com quem está determinado equipamento?**
-**2. Qual o valor de compra de um ativo?
-**3. Quantos ativos a empresa possui?
-**4. Quanto custou a compra de um ativo?
-**5. Quanto este ativo já depreciou na empresa?
-**6. Já houve alguma manutenção em um determinado ativo?
+
+**2. Qual o valor de compra de um ativo?**
+
+**3. Quantos ativos a empresa possui?**
+
+**4. Quanto custou a compra de um ativo?**
+
+**5. Quanto este ativo já depreciou na empresa?**
+
+**6. Já houve alguma manutenção em um determinado ativo?**
 
 Entre outras perguntas que são básicas para a empresa poder controlar os ativos que ela possui, podendo assim tomar uma decisão com mais informações que irão auxiliar na tomada de decisão.
 
