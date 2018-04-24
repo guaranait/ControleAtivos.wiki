@@ -5,6 +5,7 @@ O nosso sistema foi idealizado usando um banco MySQL devido ao conhecimento da e
 ![](https://github.com/RodrigoDriMachado/ControleAtivos/blob/master/Modelo%20Logico%20DB/CadastroDeAtivo.png)
 
 As tabelas **"PERFIL"** , **"USUARIOS_SISTEMA"** e **"LOGIN"** são tabelas criadas apenas para controle de acesso ao sistema de ativos, portanto para que um colaborador da empresa tenha acesso ao sistema ele precisa ou estar de posse do usuário administrativo que lhe concederá acesso total ao sistema, ou deve ser incluído por um administrador na tabela **"USUARIOS_SISTEMAS"** informando o seu "ID" de funcionário, o "ID_PERFIL" que é o código equivalente ao perfil registrado na tabela **"PERFIL"** e a "SENHA" que é senha para acesso ao sistema.
+
 Quanto as outras entidades descriminadas no modelo acima, são para controlar as informações relativas ao ativo / imobilizado da empresa, e em um sistema de controle de ativos uma das principais informações que devem ser registradas é a de quem e quando foi realizado o empréstimo de um determinado ativo, portanto quando o administrador do sistema informar que realizou a entrega deste imobilizado para um funcionário a informação ficará registrada na tabela de **"EMPRESTIMO"**, e no momento que ele mandar registrar a informação no banco, teremos algumas validações para garantirmos a consistência da informação, portanto o "ID_FUNCIONARIO" informado no formulário deverá estar registrado na tabela **"FUNCIONARIO"**.
 
 Em cada entidade incluímos quatro campos para controle do sistema, a fim de ter informações de log, são eles:
