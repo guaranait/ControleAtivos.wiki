@@ -2,7 +2,7 @@
 ***
 
 
-O objetivo deste projeto é trazer a sua empresa um controle maior sobre seus ativos, em nosso sistema implementamos algumas funcionalidades que irão lhe permitir responder algumas perguntas básicas sobre cada ativo imobilizado na empresa, perguntas como:
+O objetivo deste projeto é trazer a sua empresa um controle maior sobre seus ativos, em nosso sistema implementamos algumas funcionalidades que irão lhe permitir responder algumas perguntas básicas sobre cada ativo imobilizado na empresa, sendo estas:
 
 **1. Com quem está determinado equipamento?**
 
@@ -16,7 +16,7 @@ O objetivo deste projeto é trazer a sua empresa um controle maior sobre seus at
 
 **6. Já houve alguma manutenção em um determinado ativo?**
 
-Entre outras perguntas que são básicas para a empresa poder controlar os ativos que ela possui, podendo assim tomar uma decisão com mais informações que irão auxiliar na tomada de decisão.
+Entre outras perguntas que são básicas para a empresa poder controlar os ativos que ela possui, podendo assim obter mais informações que irão auxiliar na tomada de decisão.
 
-Se gostou do nosso projeto e está curioso para conhecer um pouco mais de nossa arquitetura, navegue nas outras paginas da nossa wiki 😁 
+Se gostou do nosso projeto e está curioso para conhecer um pouco mais de nossa arquitetura, navegue nas outras páginas da nossa wiki 😁 
 ***
