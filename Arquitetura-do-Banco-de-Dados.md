@@ -16,4 +16,4 @@ Em cada entidade incluímos quatro campos para controle do sistema, a fim de ter
 
 3. **DT_CRIACAO**: Esse campo irá contemplar a informação da data e hora em que o registro foi inserido na tabela pelo sistema, no nosso projeto iremos utilizar uma função do java que nos retornará a data e hora da jvm no momento em que o registro foi inserido, e essa é a informação que será gravada na tabela.
 
-4. **DT_MODIFICAO**: Neste campo será incluída a informação de quando foi a data e hora da ultima alteração do registro, este campo também terá a informação vinda da função do java.
+4. **DT_MODIFICACAO**: Neste campo será incluída a informação de quando foi a data e hora da ultima alteração do registro, este campo também terá a informação vinda da função do java.
