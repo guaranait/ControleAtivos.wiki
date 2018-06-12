@@ -1,1 +1,0 @@
-Entre em contato com nossa equipe [aqui](https://github.com/guaranait/ControleAtivos/wiki/Equipe).
