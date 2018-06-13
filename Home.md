@@ -22,7 +22,7 @@ Se gostou do nosso projeto e está curioso para conhecer um pouco mais de nossa 
 
 
 ***
-**STAKEHOLDERS**
+**STAKEHOLDERS DO PROJETO**
 
 ***
 
