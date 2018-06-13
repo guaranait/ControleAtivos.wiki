@@ -1,4 +1,4 @@
-### Pojeto de Controle de Ativos GuaranaIT
+### **PROJETO DE CONTROLE DE ATIVOS - GUARANAIT**
 ***
 
 
@@ -22,7 +22,7 @@ Se gostou do nosso projeto e está curioso para conhecer um pouco mais de nossa 
 
 
 ***
-**STAKEHOLDERS DO PROJETO**
+### **STAKEHOLDERS DO PROJETO**
 
 ***
 
@@ -30,3 +30,59 @@ Se gostou do nosso projeto e está curioso para conhecer um pouco mais de nossa 
 * > Alessandra Costa Smolenaars Dutra (Professora da Disciplina).
 * > Bruno Bulso (Co-Fundador Kobe).
 * > Fabio Barboza (Co-Fundador Kobe).
+
+***
+
+### **REUNIÕES**
+***
+
+* 07/03/2018 - Início do Semestre 2018/1
+
+1.  Apresentação da Disciplina.
+2.  Dinâmica de Grupo.
+
+***
+
+* 04/04/2018 - Proposta Comercial
+
+1.  Entrega e Apresentação da Proposta Comercial ao Cliente. 
+
+***
+
+* [18/04/2018 - Sprint 1](https://github.com/guaranait/ControleAtivos/wiki/Sprints)
+
+1.  Entrega e Apresentação da Sprint 1;
+    
+2.  _Feedback_ dos Stakeholders quanto a Sprint 1;
+    
+3.  Planejamento Sprint 2;
+
+***
+
+* 07/05/2018 - Reunião de Alinhamento
+
+1.  Conferência para Validaçãoe dos Requisitos da Sprint 2;
+
+***
+
+* [16/05/2018 - Sprint 2](https://github.com/guaranait/ControleAtivos/wiki/Sprints)
+1.  Entrega e Apresentação da Sprint 2;
+2.  _Feedback_ do Stakeholders quanto a Sprint 2;
+3.  Planejamento Sprint 3;
+
+***
+
+* [13/06/2018 - Sprint 3](https://github.com/guaranait/ControleAtivos/wiki/Sprints) 
+1.  Entrega e Apresentação da Sprint 3;
+2.  _Feedback_ do Stakeholders quanto a Sprint 3;
+3.  Planejamento Sprint 4;
+
+***
+
+* [04/07/2018 - Sprint 4](https://github.com/guaranait/ControleAtivos/wiki/Sprints)
+1.  Entrega e Apresentação da Sprint 4;
+2.  _Feedback_ do Stakeholders quanto a Sprint 4;
+3.  _Feedback_ do Stakeholders quanto ao projeto;
+4.  Finalização do Projeto;
+
+***
