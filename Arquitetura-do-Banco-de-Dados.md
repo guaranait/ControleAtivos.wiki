@@ -2,7 +2,7 @@
 
 O nosso sistema foi idealizado usando um banco MySQL devido ao conhecimento da equipe do projeto, temos maior conhecimento sobre bancos relacionais do que bancos NoSQL, desse modo com o levantamento dos requisitos do projeto e detalhando os requisitos chegamos a seguinte modelagem do banco.
 
-![ModeloLogico](https://github.com/guaranait/ControleAtivos/blob/DEV_SRPINT_1/Modelo%20Logico%20DB/CadastroDeAtivo.png)
+![ModeloLogico](https://raw.githubusercontent.com/guaranait/ControleAtivos/dev/Documenta%C3%A7%C3%A3o/Banco%20de%20Dados/Modelo%20Logico/CadastroDeAtivo.png)
 
 As tabelas **"PERFIL"** , **"USUARIOS_SISTEMA"** e **"LOGIN"** são tabelas criadas apenas para controle de acesso ao sistema de ativos, portanto para que um colaborador da empresa tenha acesso ao sistema ele precisa ou estar de posse do usuário administrativo que lhe concederá acesso total ao sistema, ou deve ser incluído por um administrador na tabela **"USUARIOS_SISTEMAS"** informando o seu "ID" de funcionário, o "ID_PERFIL" que é o código equivalente ao perfil registrado na tabela **"PERFIL"** e a "SENHA" que é senha para acesso ao sistema.
 
