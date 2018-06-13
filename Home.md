@@ -19,4 +19,14 @@ O objetivo deste projeto é trazer a sua empresa um controle maior sobre seus at
 Entre outras perguntas que são básicas para a empresa poder controlar os ativos que ela possui, podendo assim obter mais informações que irão auxiliar na tomada de decisão.
 
 Se gostou do nosso projeto e está curioso para conhecer um pouco mais de nossa arquitetura, navegue nas outras páginas da nossa wiki 😁 
+
+
 ***
+**STAKEHOLDERS**
+
+***
+
+
+* > Alessandra Costa Smolenaars Dutra (Professora da Disciplina).
+* > Bruno Bulso (Co-Fundador Kobe).
+* > Fabio Barboza (Co-Fundador Kobe).
