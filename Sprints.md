@@ -1,4 +1,7 @@
-Neste projeto foi utilizado uma adaptação da metodologia SCRUM, onde o processo foi dividido em 4 Sprints acordadas inicialmente com o cliente, cada uma com cerca de 3 semanas de duração.
+Neste projeto utilizamos uma adaptação da metologia SCRUM, onde dividimos o processo de desenvolvimento em 4 (quatro) Sprints acordadas com o cliente, onde cada uma em média possuía cerca de 3 semanas de duração.
+
+Abaixo, segue as funcionalidades apresentadas em cada Sprint e seu respectivo status perante o 
+_feedback_ do cliente.
 
 ![LEGENDAS](https://github.com/guaranait/ControleAtivos/blob/dev/Documenta%C3%A7%C3%A3o/Wiki/SPRINTS/Legenda.PNG)
 
