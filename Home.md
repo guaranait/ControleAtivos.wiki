@@ -67,22 +67,22 @@ Se gostou do nosso projeto e está curioso para conhecer um pouco mais de nossa 
 
 * [16/05/2018 - Sprint 2](https://github.com/guaranait/ControleAtivos/wiki/Sprints)
 1.  Entrega e Apresentação da Sprint 2;
-2.  _Feedback_ do Stakeholders quanto a Sprint 2;
+2.  _Feedback_ dos Stakeholders quanto a Sprint 2;
 3.  Planejamento Sprint 3;
 
 ***
 
 * [13/06/2018 - Sprint 3](https://github.com/guaranait/ControleAtivos/wiki/Sprints) 
 1.  Entrega e Apresentação da Sprint 3;
-2.  _Feedback_ do Stakeholders quanto a Sprint 3;
+2.  _Feedback_ dos Stakeholders quanto a Sprint 3;
 3.  Planejamento Sprint 4;
 
 ***
 
 * [04/07/2018 - Sprint 4](https://github.com/guaranait/ControleAtivos/wiki/Sprints)
 1.  Entrega e Apresentação da Sprint 4;
-2.  _Feedback_ do Stakeholders quanto a Sprint 4;
-3.  _Feedback_ do Stakeholders quanto ao projeto;
+2.  _Feedback_ dos Stakeholders quanto a Sprint 4;
+3.  _Feedback_ dos Stakeholders quanto ao projeto;
 4.  Finalização do Projeto;
 
 ***
