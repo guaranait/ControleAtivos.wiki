@@ -9,6 +9,6 @@ _feedback_ do cliente.
 
 ![SPRINT2](https://github.com/guaranait/ControleAtivos/blob/dev/Documenta%C3%A7%C3%A3o/Wiki/SPRINTS/Sprint%202.PNG)
 
-![SPRINT3](https://github.com/guaranait/ControleAtivos/blob/dev/Documenta%C3%A7%C3%A3o/Wiki/SPRINTS/Sprint%203.PNG)
+![SPRINT3](https://github.com/guaranait/ControleAtivos/blob/master/Documenta%C3%A7%C3%A3o/Wiki/SPRINTS/Sprint%203_revista.PNG)
 
-![SPRINT4](https://github.com/guaranait/ControleAtivos/blob/dev/Documenta%C3%A7%C3%A3o/Wiki/SPRINTS/Sprint%204.PNG)
+![SPRINT4](https://github.com/guaranait/ControleAtivos/blob/master/Documenta%C3%A7%C3%A3o/Wiki/SPRINTS/Sprint%204_revista.PNG)
